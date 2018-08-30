@@ -38,3 +38,6 @@ EmptyEpsilon.app/Contents/MacOS/EmptyEpsilon
 ```
 
 > Remarque: l'application compilée nécessite les paquets Homebrew `cmake` et `sfml` installée localement pour pouvoir fonctionner.
+
+## Installer le jeu
+Copier `EmptyEpsilon.app` dans le répertoire `/Applications`
