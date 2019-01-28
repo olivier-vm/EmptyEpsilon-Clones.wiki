@@ -1,5 +1,6 @@
 # Prérequis - Home Brew
 Si home brew n’est pas installé sur le Mac, il faut d’abord l’installer: voir https://brew.sh
+
 Pour la procédure d’installation, à priori juste tapper ceci dans un console suffit (normalement il faut les droits admin):
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
