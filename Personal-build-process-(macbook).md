@@ -1,0 +1,13 @@
+# on Olivier's MacBook
+
+```
+cd /Users/olivier/emptyepsilon
+rm -rf EmptyEpsilon-Clones
+cp -pr ../github/EmptyEpsilon-Clones .
+cd EmptyEpsilon-Clones/
+cmake CMakeLists.txt -DSERIOUS_PROTON_DIR=../SeriousProton/
+make -j > /Users/olivier/emptyepsilon/compile.log
+make -j install >> /Users/olivier/emptyepsilon/compile.log
+
+EmptyEpsilon.app/Contents/MacOS/EmptyEpsilon
+```
