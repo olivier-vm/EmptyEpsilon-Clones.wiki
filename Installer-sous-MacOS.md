@@ -12,5 +12,5 @@ brew install cmake sfml
 ```
 
 # Executer le jeu
-Exécuter le .app (voir releases)
+Exécuter le .app (voir https://github.com/olivier-vm/EmptyEpsilon-Clones/releases/latest)
 Eventuellement déplacer dans le répertoire “Applications” du Mac.
