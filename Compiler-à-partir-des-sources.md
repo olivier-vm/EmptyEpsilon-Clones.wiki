@@ -14,7 +14,7 @@ brew install cmake sfml
 ```
 
 ## Cloner les repos
-Créer un nouveau répertoire `emptyepsilon` où sera rapatrié les sources du jeu, et télécharger `SeriousProton` (game engine) et `EmptyEpsilon` (le jeu).
+Créer un nouveau répertoire `emptyepsilon` où sera rapatrié les sources du jeu, et télécharger `SeriousProton` (game engine) et `EmptyEpsilon-Clones` (le jeu, variante Garou Clones).
 ```
 mkdir -p emptyepsilon && cd emptyepsilon
 
@@ -23,9 +23,10 @@ git clone https://github.com/olivier-vm/EmptyEpsilon-Clones.git
 ```
 
 ## Compilation du jeu
-Aller dans le répertoire `EmptyEpsilon` et compiler.
+Aller dans le répertoire `EmptyEpsilon`, forcer l'utilisation de la variante "Clones", et compiler.
 ```
 cd EmptyEpsilon-Clones
+git checkout variant/garou
 
 cmake CMakeLists.txt -DSERIOUS_PROTON_DIR=../SeriousProton/
 make -j && make -j install
