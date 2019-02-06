@@ -6,9 +6,9 @@ Pour la procédure d’installation, à priori juste tapper ceci dans un console
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 # Prérequis - packages
-Ensuite il faut installer les 2 package nécessaire pour Empty Epsilon (ce sont les librairies qui sont utilisées par le jeu)
+Ensuite il faut installer le package nécessaire pour Empty Epsilon (les librairies SFML qui sont utilisées par le jeu)
 ```
-brew install cmake sfml
+brew install sfml
 ```
 
 # Executer le jeu
