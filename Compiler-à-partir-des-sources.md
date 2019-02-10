@@ -7,10 +7,10 @@ xcode-select --install
 
 Installer le gestionnaire de paquets [Homebrew](http://brew.sh/) afin d'installer certaines dépendances avant de compiler EmptyEpsilon.
 
-Installer `cmake` et SFML pour compiler le code et la dépendance `smfl` dont EmptyEpsilon nécessite.
+Installer `cmake` et `sfml` pour compiler le code et les librairies `smfl` dont EmptyEpsilon nécessite.
 Si `git` n'est pas présent, il peut être installé avec `brew`.
 ```
-brew install cmake sfml
+brew install git cmake sfml
 ```
 
 ## Cloner les repos
