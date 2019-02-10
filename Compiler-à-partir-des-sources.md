@@ -10,7 +10,7 @@ Installer le gestionnaire de paquets [Homebrew](http://brew.sh/) afin d'installe
 Installer `cmake` et `sfml` pour compiler le code et les librairies `smfl` dont EmptyEpsilon nécessite.
 Si `git` n'est pas présent, il peut être installé avec `brew`.
 ```
-brew install git cmake sfml
+brew install cmake sfml
 ```
 
 ## Cloner les repos
