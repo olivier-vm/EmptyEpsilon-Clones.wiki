@@ -25,7 +25,7 @@ git clone https://github.com/olivier-vm/EmptyEpsilon-Clones.git
 ## Compilation du jeu
 
 ### (Optionel) Pour petite/vieille config, machine avec peu de mémoire vive
-Augmenter temporairement certain paramètre kernel le temps de la compilation
+Augmenter temporairement certains paramètres du noyau le temps de la compilation. Ces paramètres seront réinitialisés avec le prochain reboot.
 ```
 sysctl -w kern.maxproc=2048
 sysctl -w kern.maxprocperuid=1024
