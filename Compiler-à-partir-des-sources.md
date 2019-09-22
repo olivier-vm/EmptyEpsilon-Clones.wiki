@@ -23,6 +23,15 @@ git clone https://github.com/olivier-vm/EmptyEpsilon-Clones.git
 ```
 
 ## Compilation du jeu
+
+### (Optionel) Pour petite/vieille config, machine avec peu de mémoire vive
+Augmenter temporairement certain paramètre kernel le temps de la compilation
+```
+sysctl -w kern.maxproc=2048
+sysctl -w kern.maxprocperuid=1024
+```
+
+### Compilation
 Aller dans le répertoire `EmptyEpsilon`, forcer l'utilisation de la variante "Clones", et compiler.
 ```
 cd EmptyEpsilon-Clones
