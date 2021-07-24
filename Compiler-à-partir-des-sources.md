@@ -78,7 +78,7 @@ drwxr-xr-x  6 ee   ee   4.0K Jul 11 10:57 SeriousProton/
 ```
 (remarque: SeriousProton apparaitra lors de la première compilation)
 ## Usage des scripts
-Le script **fetch-git-ee.sh** est uniqument nécessaire pour resynchroniser les repos. Souvent utilisé si on mopdifie les scripts de build, et qu'on veut pouvoir les resynchroniser en local -> a priori pas nécessaire.
+Le script **fetch-git-ee.sh** est uniqument nécessaire pour resynchroniser les repos. Souvent utilisé si on modifie les scripts de build, et qu'on veut pouvoir les resynchroniser en local -> a priori pas nécessaire.
 
 Le script **build-win.sh** est le script à lancer pour démarrer la compilation.
 ```
