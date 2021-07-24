@@ -61,6 +61,7 @@ Dans votre répertoire de travail:
 git clone https://github.com/olivier-vm/EmptyEpsilon-Clones.git
 cd EmptyEpsilon-Clones
 git checkout variant/garou
+cd ..
 ```
 Créer deux liens symboliques pour lancer la compilation
 ```
