@@ -59,6 +59,8 @@ sudo apt install git
 Dans votre répertoire de travail:
 ```
 git clone https://github.com/olivier-vm/EmptyEpsilon-Clones.git
+cd EmptyEpsilon-Clones
+git checkout variant/garou
 ```
 Créer deux liens symboliques pour lancer la compilation
 ```
