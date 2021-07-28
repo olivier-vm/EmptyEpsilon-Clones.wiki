@@ -10,7 +10,7 @@ Installer `cmake` et `sfml` pour compiler le code et les librairies `smfl` dont 
 
 Si `git` n'est pas présent, il peut être installé avec `brew`.
 ```
-brew install cmake sfml
+brew install cmake sfml ninja
 ```
 ## Cloner les repos
 Créer un nouveau répertoire `emptyepsilon` où sera rapatrié les sources du jeu, et télécharger `SeriousProton` (game engine) et `EmptyEpsilon-Clones` (le jeu, variante Garou Clones).
