@@ -3,6 +3,7 @@
 `xcode` doit être installé
 
 remarque: après une mise à jour de macOS il est impératif de forcer la réinstallation de Command_Line_Tools_for_Xcode_xxxxxxx.dmg. A charger sur le site developer d'Apple ou effacer le répertoire pour permet à `xcode-select` de le réinstaller.
+
 (optionel)
 ```
 sudo rm -rf /Library/Developer/CommandLineTools
