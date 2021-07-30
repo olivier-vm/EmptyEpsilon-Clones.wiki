@@ -16,9 +16,9 @@ Installer le gestionnaire de paquets [Homebrew](http://brew.sh/) afin d'installe
 
 Installer `cmake` `ninja` et `sfml` pour compiler le code et les librairies `smfl` dont EmptyEpsilon nécessite.
 
-Si `git` n'est pas présent, il peut être installé avec `brew`.
+Et si `git` n'est pas présent, il peut être installé avec `brew`.
 ```
-brew install cmake sfml ninja
+brew install git cmake sfml ninja
 ```
 ## Cloner les repos
 Créer un nouveau répertoire `emptyepsilon` où sera rapatrié les sources du jeu, et télécharger `SeriousProton` (game engine) et `EmptyEpsilon-Clones` (le jeu, variante Garou Clones).
